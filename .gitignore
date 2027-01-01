@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# ChromaDB local database
+chroma_db/
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+
+# Automatically generated editor files
+.github/modernize/

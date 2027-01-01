@@ -1,0 +1,14 @@
+COMPANY ACCOUNT SECURITY POLICY
+
+1. Employees must keep their login credentials private.
+
+2. Passwords must never be shared with other employees.
+
+3. Employees must use authorized company accounts
+   for official work.
+
+4. Suspicious account activity must be reported
+   to the IT security team.
+
+5. Employees must follow company authentication
+   and security procedures.
